@@ -1,0 +1,77 @@
+{
+  "name": "dsh-diskradar",
+  "version": "0.1.0",
+  "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer.",
+  "homepage": "https://github.com/gifts1912/diskradar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/diskradar.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "diskradar",
+    "磁盘空间监控",
+    "磁盘监控",
+    "Disk Space Monitor",
+    "disk",
+    "storage",
+    "space",
+    "monitor",
+    "filesystem",
+    "quota",
+    "alert",
+    "growth",
+    "capacity",
+    "trend",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "web",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
