@@ -91,4 +91,14 @@ Use `npx -y diskradar-mcp@0.1.2 mcp` for stdio. To register with one of Cursor, 
 
 ![DiskRadar 中文示例](assets/demo-diskradar-zh.gif)
 
+## DeepSeek Harness
+
+[磁盘空间快用完了，哪个文件在变大？](https://www.zhiyuanv.com/deepseek-harness-diskradar-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar) · [智能体运维](https://www.zhiyuanv.com/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar)
+
+点击「体验示例」观察三个采样区间。示例为模拟下降曲线，不会真的写满硬盘。 示例剩余 10 GiB，每 5 秒减少 500 MiB，按当前速度估算约 102.4 秒。
+
+[Which file is growing as free disk space falls?](https://www.zhiyuanv.com/en/deepseek-harness-diskradar-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar) · [Agent operations](https://www.zhiyuanv.com/en/deepseek-harness-agents-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar)
+
+Run the example and inspect three intervals. This uses simulated consumption and does not fill your drive. With 10 GiB free and 500 MiB lost every five seconds, the estimate is 102.4 seconds.
+
 [More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)
