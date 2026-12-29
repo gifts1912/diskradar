@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/diskradar",
   "title": "Disk Space Monitor · DiskRadar",
   "description": "Disk Space Monitor — Track free space and fast growth in selected folders",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/diskradar.html",
   "repository": {
     "url": "https://github.com/gifts1912/diskradar",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "diskradar-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

@@ -30845,7 +30845,21 @@ function createWork(w, o) {
   const store = new Store(o.home, JSON.stringify([root, o.scope ?? "standalone"]));
   const runtime = o.host;
   async function call(name, body, local = false, signal = new AbortController().signal) {
+    let pathField;
     try {
+      let workspacePath2 = function(value, directory = false) {
+        try {
+          return confined(root, value, directory);
+        } catch (err) {
+          if (local && x.success)
+            pathField = Object.keys(a.schema.shape).find((k) => {
+              const input2 = x.data[k];
+              return input2 === value || Array.isArray(input2) && input2.includes(value) || k === "configRefs" && Array.isArray(input2) && input2.some((v) => x.data.projectRef + "/" + v === value);
+            });
+          throw err;
+        }
+      };
+      var workspacePath = workspacePath2;
       check2(Object.hasOwn(w.actions, name), "UNKNOWN_ACTION");
       const a = w.actions[name];
       check2(!a.local || local, "LOCAL_ONLY");
@@ -30855,15 +30869,16 @@ function createWork(w, o) {
       if (runtime?.validate)
         check2(await runtime.validate().catch(() => false), "OUT_OF_SCOPE");
       const x = a.schema.safeParse(body);
-      check2(x.success);
+      if (!x.success)
+        throw x.error;
       const ctx = {
         root,
         store,
         local,
         signal,
         host: o.host,
-        read: (p) => (0, import_node_fs2.readFileSync)(confined(root, p)),
-        dir: (p) => confined(root, p, true),
+        read: (p) => (0, import_node_fs2.readFileSync)(workspacePath2(p)),
+        dir: (p) => workspacePath2(p, true),
         allow: async (key) => {
           if (o.account)
             check2(await o.account.allowed(key === void 0 ? void 0 : useKey(hash2(key))), "PRO_REQUIRED");
@@ -30880,7 +30895,7 @@ function createWork(w, o) {
     } catch (e) {
       const code = e instanceof Failure ? e.message : e instanceof SyntaxError || e instanceof external_exports.ZodError ? "INVALID_INPUT" : e?.code === "ENOENT" ? "NOT_FOUND" : "PROCESS_FAILED";
       const issue3 = local && e instanceof external_exports.ZodError ? e.issues[0] : void 0;
-      const detail = issue3 && {
+      const detail = pathField ? { field: pathField, reason: code } : issue3 && {
         field: issue3.path.filter((x) => typeof x === "string").join("."),
         row: typeof issue3.path[0] === "number" ? issue3.path[0] + 1 : void 0,
         reason: issue3.code
@@ -31027,6 +31042,7 @@ function status2(c) {
   return m?.state ? {
     mode: m.stopped ? "stopped" : "online",
     ...m.state,
+    ...c.local && m.trend.points.length > 1 ? { trend: m.trend.points } : {},
     quotaExceeded: m.quotaExceeded,
     logicalBytes: String(m.lastBytes),
     volumeRef: c.store.id("volume", "current"),
@@ -31127,7 +31143,7 @@ var import_node_path6 = require("node:path");
 // package.json
 var package_default = {
   name: "diskradar",
-  version: "0.1.1",
+  version: "0.1.2",
   private: true,
   type: "module",
   description: "\u78C1\u76D8\u7A7A\u95F4\u76D1\u63A7\uFF1A\u76D1\u6D4B\u6240\u9009\u76EE\u5F55\u7684\u589E\u957F\u548C\u5377\u4F59\u91CF\uFF0C\u4F30\u7B97\u5269\u4F59\u65F6\u95F4\u5E76\u5B9A\u4F4D\u5FEB\u901F\u589E\u957F\u6587\u4EF6\u3002\u4EC5\u8BFB\u5143\u6570\u636E\uFF0C\u4E0D\u5220\u9664\u6587\u4EF6\uFF0C\u672C\u673A\u5904\u7406\u3002",
