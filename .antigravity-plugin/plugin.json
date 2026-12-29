@@ -1,0 +1,42 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "diskradar",
+  "displayName": "Disk Space Monitor · DiskRadar",
+  "version": "0.1.1",
+  "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use DiskRadar in the current workspace",
+    "Run DiskRadar on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Yunfan"
+  },
+  "homepage": "https://zhiyuanv.com/diskradar.html",
+  "license": "UNLICENSED",
+  "keywords": [
+    "diskradar",
+    "磁盘空间监控",
+    "磁盘监控",
+    "disk space monitor",
+    "disk",
+    "storage",
+    "space",
+    "monitor",
+    "filesystem",
+    "quota",
+    "alert",
+    "growth",
+    "capacity",
+    "trend",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ]
+}

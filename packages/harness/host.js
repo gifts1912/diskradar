@@ -23839,7 +23839,7 @@ import { join as join6 } from "node:path";
 // package.json
 var package_default = {
   name: "diskradar",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "\u78C1\u76D8\u7A7A\u95F4\u76D1\u63A7\uFF1A\u76D1\u6D4B\u6240\u9009\u76EE\u5F55\u7684\u589E\u957F\u548C\u5377\u4F59\u91CF\uFF0C\u4F30\u7B97\u5269\u4F59\u65F6\u95F4\u5E76\u5B9A\u4F4D\u5FEB\u901F\u589E\u957F\u6587\u4EF6\u3002\u4EC5\u8BFB\u5143\u6570\u636E\uFF0C\u4E0D\u5220\u9664\u6587\u4EF6\uFF0C\u672C\u673A\u5904\u7406\u3002",

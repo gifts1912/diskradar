@@ -1,0 +1,80 @@
+{
+  "name": "diskradar",
+  "displayName": "Disk Space Monitor · DiskRadar",
+  "displayNameShort": "Disk Monitor · DiskRadar",
+  "displayNameZh": "磁盘空间监控 · DiskRadar",
+  "displayNameMiniZh": "磁盘监控·DiskRadar",
+  "description": "Disk Space Monitor — Track free space and fast growth in selected folders. Estimate time remaining and identify growing files. Local processing on your computer.",
+  "descriptionZh": "磁盘空间监控：监测所选目录的增长和卷余量，估算剩余时间并定位快速增长文件。仅读元数据，不删除文件，本机处理。",
+  "capabilities": [
+    "Track free space and fast growth in selected folders",
+    "Estimate time remaining and identify growing files",
+    "Process files locally without uploading source data"
+  ],
+  "capabilitiesZh": [
+    "监测所选目录的增长和卷余量",
+    "估算剩余时间并定位快速增长文件",
+    "仅读元数据，不删除文件，在本机处理"
+  ],
+  "keywords": [
+    "diskradar",
+    "磁盘空间监控",
+    "磁盘监控",
+    "Disk Space Monitor",
+    "disk",
+    "storage",
+    "space",
+    "monitor",
+    "filesystem",
+    "quota",
+    "alert",
+    "growth",
+    "capacity",
+    "trend",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "coreTerms": [
+    "磁盘监控",
+    "Disk Space Monitor",
+    "Disk Monitor",
+    "disk"
+  ],
+  "githubTopics": [
+    "disk",
+    "storage",
+    "space",
+    "monitor",
+    "filesystem",
+    "quota",
+    "alert",
+    "growth",
+    "capacity",
+    "trend",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor",
+    "diskradar"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/diskradar.html",
+  "repository": "https://github.com/gifts1912/diskradar",
+  "category": "development"
+}
