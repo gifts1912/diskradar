@@ -4,6 +4,16 @@ Disk Space Monitor — Track free space and fast growth in selected folders. Est
 
 [中文使用指南](packages/harness/README.zh.md) · [English guide](packages/harness/README.md) · [Zhiyuan Vision tools](https://www.zhiyuanv.com/software.html?lang=en)
 
+## Try it in DeepSeek Harness
+
+Start monitoring a folder in Harness. Wait for several intervals, review file growth and gaps, then stop monitoring.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-diskradar-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar)
+
+在 Harness 选择要监测的目录，开始采样。等待多个区间，查看增长文件和观测中断标志，排查结束后停止监测。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-diskradar-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=diskradar)
+
 ## Install
 
 ```bash
