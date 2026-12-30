@@ -182,3 +182,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示可用空间、耗尽时间估计和增长最快的 3 个文件。紧急告警及其依据始终可见。Pro 可展开第 4 个及之后的增长热点，查看各路径增量和速率。 **¥19.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Three growth hotspots free. Pro shows the remaining files and rates. **CNY 19.9/year** for DiskRadar only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
