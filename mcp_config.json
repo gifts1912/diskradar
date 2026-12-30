@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "diskradar-mcp@0.1.7",
+        "diskradar-mcp@0.1.8",
         "mcp"
       ]
     }
